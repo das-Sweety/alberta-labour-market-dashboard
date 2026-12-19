@@ -1,0 +1,89 @@
+noc3_key,noc3_code,noc3_name
+1,TOTAL,"Total, all occupations"
+2,000,Legislative and senior managers (except legislators)
+3,100,"Specialized middle management occupations in administrative services, financial and business services and communication (except broadcasting)"
+4,111,Professional occupations in finance
+5,112,Professional occupations in business
+6,120,Administrative and financial supervisors
+7,121,Specialized administrative occupations
+8,122,"Accounting, insurance and related business administrative occupations"
+9,131,Administrative occupations
+10,132,Transportation and production logistics coordinators and customs brokers and related broker occupations
+11,141,"Office, court, and data support occupations"
+12,142,"Financial, insurance and related administrative support workers"
+13,143,"Library, correspondence and other clerks"
+14,144,"Supply chain logistics, tracking and scheduling coordination occupations"
+15,200,"Specialized middle management occupations in engineering, architecture, science and information systems"
+16,211,Professional occupations in natural sciences
+17,212,Professional occupations in applied sciences (except engineering)
+18,213,Professional occupations in engineering
+19,221,Technical occupations related to natural sciences
+20,222,Technical occupations related to applied sciences (except engineering)
+21,223,Technical occupations related to engineering
+22,300,Specialized middle management occupations in health care
+23,311,Health treating and consultation services professionals
+24,312,Therapy and assessment professionals
+25,313,Nursing and allied health professionals
+26,321,Technical occupations in health (except practitioners of natural healing)
+27,322,Practitioners of natural healing
+28,331,Assisting occupations in support of health services
+29,400,"Managers in public administration, in education and social and community services and in public protection services"
+30,411,Professional occupations in law
+31,412,Professional occupations in education services
+32,413,Professional occupations in social and community services
+33,414,Professional occupations in government services
+34,421,Occupations in front-line public protection services
+35,422,"Paraprofessional occupations in legal, social, community and education services"
+36,431,Assisting occupations in educational
+37,432,Assisting occupations in legal and public protection
+38,441,Home care provider occupations
+39,451,"Student monitors, crossing guards and related occupations"
+40,500,"Specialized middle management occupations in art, culture, recreation and sport"
+41,511,Professional occupations in art and culture
+42,521,Technical occupations in art and culture
+43,531,Occupations in art and culture
+44,532,Occupations in sports
+45,551,Support occupations in art and culture
+46,600,Middle management occupations in retail and wholesale trade and customer services
+47,620,Retail sales and service supervisors
+48,621,Specialized sales occupations
+49,622,Specialized services occupations
+50,631,Occupations in sales
+51,632,Occupations in services
+52,641,Retail salespersons and non-technical wholesale trade sales and account representatives
+53,642,Occupations in personal service
+54,643,"Occupations in food, accommodation and tourism"
+55,644,"Occupations in customer, information and protective services"
+56,651,Sales support occupations
+57,652,"Support occupations in food, accommodation and tourism"
+58,653,Support occupations in cleaning and related services
+59,700,Middle management occupations in trades and transportation
+60,720,Technical trades contractors and supervisors
+61,721,Technical industrial trades
+62,722,Technical electrical trades
+63,723,Technical construction trades
+64,724,Technical maintenance trades
+65,725,Technical equipment operation trades
+66,726,Transportation officers and controllers
+67,729,Other technical trades
+68,731,General construction trades
+69,732,"Building maintenance installers, servicers and repairers"
+70,733,Transportation occupations
+71,734,"Operators, drillers and blasters"
+72,741,Mail and message distribution occupations
+73,742,"Transport equipment operators, utility maintenance and related workers"
+74,751,Helpers and labourers
+75,752,"Transport drivers, operators and labourers"
+76,800,Middle management occupations in production and agriculture
+77,820,"Supervisors in natural resources, agriculture and related production"
+78,831,Occupations in natural resources and fisheries
+79,841,Workers in natural resources and fisheries
+80,851,"Harvesting, landscaping and natural resources labourers"
+81,900,Middle management occupations in manufacturing and utilities
+82,920,"Supervisors, processing, manufacturing, assembly and fabrication occupations"
+83,921,Utilities equipment operators and controllers
+84,931,Central control and process operators in processing and manufacturing
+85,932,Aircraft assemblers and aircraft assembly inspectors
+86,941,Processing and manufacturing machine operators and related production workers
+87,942,Assemblers and inspectors in manufacturing
+88,951,"Labourers in processing, manufacturing and utilities"

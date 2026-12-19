@@ -1,0 +1,475 @@
+industry_key,naics_code,industry_name,level,lfs_top_level
+1,TOTAL,"Total, all industries",Total,0
+2,11,"Agriculture, forestry, fishing and hunting",Sector,0
+3,11-33N,Goods producing industries,Other,0
+4,111,Crop production,Subsector,0
+5,"111-112, 1100, 1151-1152",Agriculture,LFS group,1
+6,112,Animal production and aquaculture,Subsector,0
+7,113,Forestry and logging,Subsector,0
+8,"113, 1153",Forestry and logging and support activities for forestry,LFS group,0
+9,1131,Timber tract operations,Industry group,0
+10,1132,Forest nurseries and gathering of forest products,Industry group,0
+11,1133,Logging,Industry group,0
+12,114,"Fishing, hunting and trapping",Subsector,0
+13,115,Support activities for agriculture and forestry,Subsector,0
+14,1153,Support activities for forestry,Industry group,0
+15,11N,"Forestry, logging and support",Other,0
+16,21,"Mining, quarrying, and oil and gas extraction",Sector,0
+17,"21, 113-114, 1153, 2100","Forestry, fishing, mining, quarrying, oil and gas",LFS group,1
+18,"21, 2100","Mining, quarrying, and oil and gas extraction",LFS group,0
+19,211,Oil and gas extraction,Subsector,0
+20,"211,2111",Oil and gas extraction,LFS group,0
+21,212,Mining and quarrying (except oil and gas),Subsector,0
+22,2121,Coal mining,Industry group,0
+23,2122,Metal ore mining,Industry group,0
+24,2123,Non-metallic mineral mining and quarrying,Industry group,0
+25,213,"Support activities for mining, and oil and gas extraction",Subsector,0
+26,"213,2131","Support activities for mining, and oil and gas extraction",LFS group,0
+27,22,Utilities,Sector,1
+28,221,Utilities,Subsector,0
+29,2211,"Electric power generation, transmission and distribution",Industry group,0
+30,2212,Natural gas distribution,Industry group,0
+31,2213,"Water, sewage and other systems",Industry group,0
+32,23,Construction,Sector,1
+33,236,Construction of buildings,Subsector,0
+34,2361,Residential building construction,Industry group,0
+35,2362,Non-residential building construction,Industry group,0
+36,237,Heavy and civil engineering construction,Subsector,0
+37,2371,Utility system construction,Industry group,0
+38,2372,Land subdivision,Industry group,0
+39,2373,"Highway, street and bridge construction",Industry group,0
+40,2379,Other heavy and civil engineering construction,Industry group,0
+41,238,Specialty trade contractors,Subsector,0
+42,2381,"Foundation, structure, and building exterior contractors",Industry group,0
+43,2382,Building equipment contractors,Industry group,0
+44,2383,Building finishing contractors,Industry group,0
+45,2389,Other specialty trade contractors,Industry group,0
+46,31-33,Manufacturing,Sector,1
+47,311,Food manufacturing,Subsector,0
+48,"311-316, 322-326",Non-durables,LFS group,0
+49,3111,Animal food manufacturing,Industry group,0
+50,3112,Grain and oilseed milling,Industry group,0
+51,3113,Sugar and confectionery product manufacturing,Industry group,0
+52,3114,Fruit and vegetable preserving and specialty food manufacturing,Industry group,0
+53,3115,Dairy product manufacturing,Industry group,0
+54,3116,Meat product manufacturing,Industry group,0
+55,3117,Seafood product preparation and packaging,Industry group,0
+56,3118,Bakeries and tortilla manufacturing,Industry group,0
+57,3119,Other food manufacturing,Industry group,0
+58,311N,Non-durable goods,Other,0
+59,312,Beverage and tobacco product manufacturing,Subsector,0
+60,3121,Beverage manufacturing,Industry group,0
+61,3122,Tobacco manufacturing,Industry group,0
+62,3123,Cannabis product manufacturing,Industry group,0
+63,313,Textile mills,Subsector,0
+64,3131,"Fibre, yarn and thread mills",Industry group,0
+65,3132,Fabric mills,Industry group,0
+66,3133,Textile and fabric finishing and fabric coating,Industry group,0
+67,314,Textile product mills,Subsector,0
+68,3141,Textile furnishings mills,Industry group,0
+69,3149,Other textile product mills,Industry group,0
+70,315,Apparel manufacturing,Subsector,0
+71,3151,Apparel knitting mills,Industry group,0
+72,3152,Cut and sew clothing manufacturing,Industry group,0
+73,3159,Clothing accessories and other clothing manufacturing,Industry group,0
+74,316,Leather and allied product manufacturing,Subsector,0
+75,3161,Leather and hide tanning and finishing,Industry group,0
+76,3162,Footwear manufacturing,Industry group,0
+77,3169,Other leather and allied product manufacturing,Industry group,0
+78,321,Wood product manufacturing,Subsector,0
+79,"321, 327, 331-339",Durables,LFS group,0
+80,3211,Sawmills and wood preservation,Industry group,0
+81,3212,"Veneer, plywood and engineered wood product manufacturing",Industry group,0
+82,3219,Other wood product manufacturing,Industry group,0
+83,321N,Durable goods,Other,0
+84,322,Paper manufacturing,Subsector,0
+85,3221,"Pulp, paper and paperboard mills",Industry group,0
+86,3222,Converted paper product manufacturing,Industry group,0
+87,323,Printing and related support activities,Subsector,0
+88,"323,3231",Printing and related support activities,LFS group,0
+89,324,Petroleum and coal product manufacturing,Subsector,0
+90,"324,3241",Petroleum and coal product manufacturing,LFS group,0
+91,325,Chemical manufacturing,Subsector,0
+92,3251,Basic chemical manufacturing,Industry group,0
+93,3252,"Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing",Industry group,0
+94,3253,"Pesticide, fertilizer and other agricultural chemical manufacturing",Industry group,0
+95,3254,Pharmaceutical and medicine manufacturing,Industry group,0
+96,3255,"Paint, coating and adhesive manufacturing",Industry group,0
+97,3256,"Soap, cleaning compound and toilet preparation manufacturing",Industry group,0
+98,3259,Other chemical product manufacturing,Industry group,0
+99,326,Plastics and rubber products manufacturing,Subsector,0
+100,3261,Plastic product manufacturing,Industry group,0
+101,3262,Rubber product manufacturing,Industry group,0
+102,327,Non-metallic mineral product manufacturing,Subsector,0
+103,3271,Clay product and refractory manufacturing,Industry group,0
+104,3272,Glass and glass product manufacturing,Industry group,0
+105,3273,Cement and concrete product manufacturing,Industry group,0
+106,3274,Lime and gypsum product manufacturing,Industry group,0
+107,3279,Other non-metallic mineral product manufacturing,Industry group,0
+108,331,Primary metal manufacturing,Subsector,0
+109,3311,Iron and steel mills and ferro-alloy manufacturing,Industry group,0
+110,3312,Steel product manufacturing from purchased steel,Industry group,0
+111,3313,Alumina and aluminum production and processing,Industry group,0
+112,3314,Non-ferrous metal (except aluminum) production and processing,Industry group,0
+113,3315,Foundries,Industry group,0
+114,332,Fabricated metal product manufacturing,Subsector,0
+115,3321,Forging and stamping,Industry group,0
+116,3322,Cutlery and hand tool manufacturing,Industry group,0
+117,3323,Architectural and structural metals manufacturing,Industry group,0
+118,3324,"Boiler, tank and shipping container manufacturing",Industry group,0
+119,3325,Hardware manufacturing,Industry group,0
+120,3326,Spring and wire product manufacturing,Industry group,0
+121,3327,"Machine shops, turned product, and screw, nut and bolt manufacturing",Industry group,0
+122,3328,"Coating, engraving, cold and heat treating and allied activities",Industry group,0
+123,3329,Other fabricated metal product manufacturing,Industry group,0
+124,333,Machinery manufacturing,Subsector,0
+125,3331,"Agricultural, construction and mining machinery manufacturing",Industry group,0
+126,3332,Industrial machinery manufacturing,Industry group,0
+127,3333,Commercial and service industry machinery manufacturing,Industry group,0
+128,3334,"Ventilation, heating, air-conditioning and commercial refrigeration equipment manufacturing",Industry group,0
+129,3335,Metalworking machinery manufacturing,Industry group,0
+130,3336,"Engine, turbine and power transmission equipment manufacturing",Industry group,0
+131,3339,Other general-purpose machinery manufacturing,Industry group,0
+132,334,Computer and electronic product manufacturing,Subsector,0
+133,3341,Computer and peripheral equipment manufacturing,Industry group,0
+134,3342,Communications equipment manufacturing,Industry group,0
+135,3343,Audio and video equipment manufacturing,Industry group,0
+136,3344,Semiconductor and other electronic component manufacturing,Industry group,0
+137,3345,"Navigational, measuring, medical and control instruments manufacturing",Industry group,0
+138,3346,Manufacturing and reproducing magnetic and optical media,Industry group,0
+139,335,"Electrical equipment, appliance and component manufacturing",Subsector,0
+140,3351,Electric lighting equipment manufacturing,Industry group,0
+141,3352,Household appliance manufacturing,Industry group,0
+142,3353,Electrical equipment manufacturing,Industry group,0
+143,3359,Other electrical equipment and component manufacturing,Industry group,0
+144,336,Transportation equipment manufacturing,Subsector,0
+145,3361,Motor vehicle manufacturing,Industry group,0
+146,3362,Motor vehicle body and trailer manufacturing,Industry group,0
+147,3363,Motor vehicle parts manufacturing,Industry group,0
+148,3364,Aerospace product and parts manufacturing,Industry group,0
+149,3365,Railroad rolling stock manufacturing,Industry group,0
+150,3366,Ship and boat building,Industry group,0
+151,3369,Other transportation equipment manufacturing,Industry group,0
+152,337,Furniture and related product manufacturing,Subsector,0
+153,3371,Household and institutional furniture and kitchen cabinet manufacturing,Industry group,0
+154,3372,Office furniture (including fixtures) manufacturing,Industry group,0
+155,3379,Other furniture-related product manufacturing,Industry group,0
+156,339,Miscellaneous manufacturing,Subsector,0
+157,3391,Medical equipment and supplies manufacturing,Industry group,0
+158,3399,Other miscellaneous manufacturing,Industry group,0
+159,41,Wholesale trade,Sector,0
+160,"41, 44-45",Wholesale and retail trade,LFS group,1
+161,41-45N,Trade,Other,0
+162,41-91N,Service producing industries,Other,0
+163,411,Farm product merchant wholesalers,Subsector,0
+164,"411,4111",Farm product merchant wholesalers,LFS group,0
+165,412,Petroleum and petroleum products merchant wholesalers,Subsector,0
+166,"412,4121","Petroleum, petroleum products, and other hydrocarbons merchant wholesalers",LFS group,0
+167,413,"Food, beverage and tobacco merchant wholesalers",Subsector,0
+168,4131,Food merchant wholesalers,Industry group,0
+169,4132,Beverage merchant wholesalers,Industry group,0
+170,4133,Cigarette and tobacco product merchant wholesalers,Industry group,0
+171,4134,Cannabis merchant wholesalers,Industry group,0
+172,414,Personal and household goods merchant wholesalers,Subsector,0
+173,4141,"Textile, clothing and footwear merchant wholesalers",Industry group,0
+174,4142,Home entertainment equipment and household appliance merchant wholesalers,Industry group,0
+175,4143,Home furnishings merchant wholesalers,Industry group,0
+176,4144,Personal goods merchant wholesalers,Industry group,0
+177,4145,"Pharmaceuticals, toiletries, cosmetics and sundries merchant wholesalers",Industry group,0
+178,415,Motor vehicle and motor vehicle parts and accessories merchant wholesalers,Subsector,0
+179,4151,Motor vehicle merchant wholesalers,Industry group,0
+180,4152,New motor vehicle parts and accessories merchant wholesalers,Industry group,0
+181,4153,Used motor vehicle parts and accessories merchant wholesalers,Industry group,0
+182,416,Building material and supplies merchant wholesalers,Subsector,0
+183,4161,"Electrical, plumbing, heating and air-conditioning equipment and supplies merchant wholesalers",Industry group,0
+184,4162,Metal service centres,Industry group,0
+185,4163,"Lumber, millwork, hardware and other building supplies merchant wholesalers",Industry group,0
+186,417,"Machinery, equipment and supplies merchant wholesalers",Subsector,0
+187,4171,"Farm, lawn and garden machinery and equipment merchant wholesalers",Industry group,0
+188,4172,"Construction, forestry, mining, and industrial machinery, equipment and supplies merchant wholesalers",Industry group,0
+189,4173,Computer and communications equipment and supplies merchant wholesalers,Industry group,0
+190,4179,"Other machinery, equipment and supplies merchant wholesalers",Industry group,0
+191,418,Miscellaneous merchant wholesalers,Subsector,0
+192,4181,Recyclable material merchant wholesalers,Industry group,0
+193,4182,"Paper, paper product and disposable plastic product merchant wholesalers",Industry group,0
+194,4183,Agricultural supplies merchant wholesalers,Industry group,0
+195,4184,Chemical (except agricultural) and allied product merchant wholesalers,Industry group,0
+196,4185,"Mineral, ore and precious metal merchant wholesalers",Industry group,0
+197,4186,"Log, wood chips, and other wood products merchant wholesalers",Industry group,0
+198,4189,Other miscellaneous merchant wholesalers,Industry group,0
+199,419,"Business-to-business electronic markets, and agents and brokers",Subsector,0
+200,"419,4191","Business-to-business electronic markets, and agents and brokers",LFS group,0
+201,44-45,Retail trade,Sector,0
+202,441,Motor vehicle and parts dealers,Subsector,0
+203,4411,Automobile dealers,Industry group,0
+204,4412,Other motor vehicle dealers,Industry group,0
+205,4413,"Automotive parts, accessories and tire retailers",Industry group,0
+206,442,Furniture and home furnishings stores,Subsector,0
+207,4421,Furniture stores,Industry group,0
+208,4422,Home furnishings stores,Industry group,0
+209,443,Electronics and appliance stores,Subsector,0
+210,"443,4431",Electronics and appliance stores,LFS group,0
+211,444,Building material and garden equipment and supplies dealers,Subsector,0
+212,4441,Building material and supplies dealers,Industry group,0
+213,4442,Lawn and garden equipment and supplies retailers,Industry group,0
+214,445,Food and beverage retailers,Subsector,0
+215,4451,Grocery and convenience retailers,Industry group,0
+216,4452,Specialty food retailers,Industry group,0
+217,4453,"Beer, wine and liquor retailers",Industry group,0
+218,446,Health and personal care stores,Subsector,0
+219,"446,4461",Health and personal care stores,LFS group,0
+220,447,Gasoline stations,Subsector,0
+221,"447,4471",Gasoline stations,LFS group,0
+222,448,Clothing and clothing accessories stores,Subsector,0
+223,4481,Clothing stores,Industry group,0
+224,4482,Shoe stores,Industry group,0
+225,4483,"Jewellery, luggage and leather goods stores",Industry group,0
+226,449,"Furniture, home furnishings, electronics and appliances retailers",Subsector,0
+227,4491,"Furniture, floor covering, window treatment and other home furnishings retailers",Industry group,0
+228,4492,Electronics and appliances retailers,Industry group,0
+229,451,"Sporting goods, hobby, book and music stores",Subsector,0
+230,4511,"Sporting goods, hobby and musical instrument stores",Industry group,0
+231,4512,"Book, periodical and music stores",Industry group,0
+232,4513,Book stores and news dealers,Industry group,0
+233,452,General merchandise stores,Subsector,0
+234,4521,Department stores,Industry group,0
+235,4529,Other general merchandise stores,Industry group,0
+236,453,Miscellaneous store retailers,Subsector,0
+237,4531,Florists,Industry group,0
+238,4532,"Office supplies, stationery and gift stores",Industry group,0
+239,4533,Used merchandise stores,Industry group,0
+240,4539,Other miscellaneous store retailers,Industry group,0
+241,454,Non-store retailers,Subsector,0
+242,4541,Electronic shopping and mail-order houses,Industry group,0
+243,4542,Vending machine operators,Industry group,0
+244,4543,Direct selling establishments,Industry group,0
+245,455,General merchandise retailers,Subsector,0
+246,4551,Department stores,Industry group,0
+247,4552,"Warehouse clubs, Supercentres and other general merchandise retailers",Industry group,0
+248,456,Health and personal care retailers,Subsector,0
+249,4561,Health and personal care retailers,Industry group,0
+250,457,Gasoline stations and fuel vendors,Subsector,0
+251,4571,Gasoline stations,Industry group,0
+252,4572,Fuel dealers,Industry group,0
+253,458,"Clothing, clothing accessories, shoes, jewelry, luggage and leather goods retailers",Subsector,0
+254,4581,Clothing and clothing accessories retailers,Industry group,0
+255,4582,Shoe retailers,Industry group,0
+256,4583,"Jewellery, luggage and leather goods retailers",Industry group,0
+257,459,"Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",Subsector,0
+258,4591,"Sporting goods, hobby and musical instrument retailers",Industry group,0
+259,4592,Book retailers and news dealers,Industry group,0
+260,4593,Florists,Industry group,0
+261,4594,"Office supplies, stationery and gift retailers",Industry group,0
+262,4595,Used merchandise retailers,Industry group,0
+263,4599,Other miscellaneous store retailers,Industry group,0
+264,48-49,Transportation and warehousing,Sector,1
+265,481,Air transportation,Subsector,0
+266,4811,Scheduled air transportation,Industry group,0
+267,4812,Non-scheduled air transportation,Industry group,0
+268,482,Rail transportation,Subsector,0
+269,"482,4821",Rail transportation,LFS group,0
+270,483,Water transportation,Subsector,0
+271,4831,"Deep sea, coastal and Great Lakes water transportation",Industry group,0
+272,4832,Inland water transportation,Industry group,0
+273,484,Truck transportation,Subsector,0
+274,4841,General freight trucking,Industry group,0
+275,4842,Specialized freight trucking,Industry group,0
+276,485,Transit and ground passenger transportation,Subsector,0
+277,4851,Urban transit systems,Industry group,0
+278,4852,Interurban and rural bus transportation,Industry group,0
+279,4853,Taxi and limousine service,Industry group,0
+280,4854,School and employee bus transportation,Industry group,0
+281,4855,Charter bus industry,Industry group,0
+282,4859,Other transit and ground passenger transportation,Industry group,0
+283,486,Pipeline transportation,Subsector,0
+284,4861,Pipeline transportation of crude oil,Industry group,0
+285,4862,Pipeline transportation of natural gas,Industry group,0
+286,4869,Other pipeline transportation,Industry group,0
+287,487,Scenic and sightseeing transportation,Subsector,0
+288,4871,"Scenic and sightseeing transportation, land",Industry group,0
+289,4872,"Scenic and sightseeing transportation, water",Industry group,0
+290,4879,"Scenic and sightseeing transportation, other",Industry group,0
+291,488,Support activities for transportation,Subsector,0
+292,4881,Support activities for air transportation,Industry group,0
+293,4882,Support activities for rail transportation,Industry group,0
+294,4883,Support activities for water transportation,Industry group,0
+295,4884,Support activities for road transportation,Industry group,0
+296,4885,Freight transportation arrangement,Industry group,0
+297,4889,Other support activities for transportation,Industry group,0
+298,491,Postal service,Subsector,0
+299,"491,4911",Postal service,LFS group,0
+300,492,Couriers and messengers,Subsector,0
+301,4921,Couriers,Industry group,0
+302,4922,Local messengers and local delivery,Industry group,0
+303,493,Warehousing and storage,Subsector,0
+304,"493,4931",Warehousing and storage,LFS group,0
+305,51,Information and cultural industries,Sector,0
+306,"51, 71","Information, culture and recreation",LFS group,1
+307,511,Publishing industries,Subsector,0
+308,5111,"Newspaper, periodical, book and directory publishers",Industry group,0
+309,5112,Software publishers,Industry group,0
+310,512,Motion picture and sound recording industries,Subsector,0
+311,5121,Motion picture and video industries,Industry group,0
+312,5122,Sound recording industries,Industry group,0
+313,513,Publishing industries,Subsector,0
+314,5131,"Newspaper, periodical, book and directory publishers",Industry group,0
+315,5132,Software publishers,Industry group,0
+316,515,Broadcasting (except Internet),Subsector,0
+317,5151,Radio and television broadcasting,Industry group,0
+318,5152,Pay and specialty television,Industry group,0
+319,516,Internet publishing and broadcasting,Subsector,0
+320,5161,Radio and television broadcasting stations,Industry group,0
+321,5162,"Media streaming distribution services, and other media networks and content providers",Industry group,0
+322,517,Telecommunications,Subsector,0
+323,5171,Wired telecommunications carriers,Industry group,0
+324,5172,Wireless telecommunications carriers (except satellite),Industry group,0
+325,5173,Telecommunications resellers,Industry group,0
+326,5174,Satellite telecommunications,Industry group,0
+327,5175,Cable and other program distribution,Industry group,0
+328,5179,Other telecommunications,Industry group,0
+329,518,"Data processing, hosting, and related services",Subsector,0
+330,"518,5182","Computing infrastructure providers, data processing, web hosting, and related services",LFS group,0
+331,5181,"Internet service providers, web search portals",Industry group,0
+332,5182,"Data processing, hosting, and related services",Industry group,0
+333,519,"Web search portals, libraries, archives, and all other information services",Subsector,0
+334,"519,5191",Other information services,LFS group,0
+335,5192,"Web search portals, libraries and archives, and all other information services",Industry group,0
+336,52,Finance and insurance,Sector,0
+337,"52, 53","Finance, insurance, real estate, rental and leasing",LFS group,1
+338,521,Monetary authorities - central bank,Subsector,0
+339,5211,Monetary authorities - central bank,Industry group,0
+340,522,Credit intermediation and related activities,Subsector,0
+341,5221,Depository credit intermediation,Industry group,0
+342,5222,Non-depository credit intermediation,Industry group,0
+343,5223,Activities related to credit intermediation,Industry group,0
+344,523,"Securities, commodity contracts, and other financial investment and related activities",Subsector,0
+345,5231,Securities and commodity contracts intermediation and brokerage,Industry group,0
+346,5232,Securities and commodity exchanges,Industry group,0
+347,5239,Other financial investment activities,Industry group,0
+348,524,Insurance carriers and related activities,Subsector,0
+349,5241,Insurance carriers,Industry group,0
+350,5242,"Agencies, brokerages and other insurance related activities",Industry group,0
+351,526,Funds and other financial vehicles,Subsector,0
+352,5261,Pension funds,Industry group,0
+353,5269,Other funds and financial vehicles,Industry group,0
+354,53,Real estate and rental and leasing,Sector,0
+355,531,Real estate,Subsector,0
+356,5311,Lessors of real estate,Industry group,0
+357,5312,Offices of real estate agents and brokers,Industry group,0
+358,5313,Activities related to real estate,Industry group,0
+359,532,Rental and leasing services,Subsector,0
+360,5321,Automotive equipment rental and leasing,Industry group,0
+361,5322,Consumer goods rental,Industry group,0
+362,5323,General rental centres,Industry group,0
+363,5324,Commercial and industrial machinery and equipment rental and leasing,Industry group,0
+364,533,Lessors of non-financial intangible assets (except copyrighted works),Subsector,0
+365,"533,5331",Lessors of non-financial intangible assets (except copyrighted works),LFS group,0
+366,54,"Professional, scientific and technical services",Sector,1
+367,541,"Professional, scientific and technical services",Subsector,0
+368,5411,Legal services,Industry group,0
+369,5412,"Accounting, tax preparation, bookkeeping and payroll services",Industry group,0
+370,5413,"Architectural, engineering and related services",Industry group,0
+371,5414,Specialized design services,Industry group,0
+372,5415,Computer systems design and related services,Industry group,0
+373,5416,"Management, scientific and technical consulting services",Industry group,0
+374,5417,Scientific research and development services,Industry group,0
+375,5418,"Advertising, public relations, and related services",Industry group,0
+376,5419,"Other professional, scientific and technical services",Industry group,0
+377,55,Management of companies and enterprises,Sector,0
+378,"55, 56","Business, building and other support services",LFS group,1
+379,551,Management of companies and enterprises,Subsector,0
+380,56,"Administrative and support, waste management and remediation services",Sector,0
+381,561,Administrative and support services,Subsector,0
+382,5611,Office administrative services,Industry group,0
+383,5612,Facilities support services,Industry group,0
+384,5613,Employment services,Industry group,0
+385,5614,Business support services,Industry group,0
+386,5615,Travel arrangement and reservation services,Industry group,0
+387,5616,Investigation and security services,Industry group,0
+388,5617,Services to buildings and dwellings,Industry group,0
+389,5619,Other support services,Industry group,0
+390,562,Waste management and remediation services,Subsector,0
+391,5621,Waste collection,Industry group,0
+392,5622,Waste treatment and disposal,Industry group,0
+393,5629,Remediation and other waste management services,Industry group,0
+394,61,Educational services,Sector,1
+395,611,Educational services,Subsector,0
+396,6111,Elementary and secondary schools,Industry group,0
+397,6112,Community colleges and C.E.G.E.P.s,Industry group,0
+398,6113,Universities,Industry group,0
+399,6114,Business schools and computer and management training,Industry group,0
+400,6115,Technical and trade schools,Industry group,0
+401,6116,Other schools and instruction,Industry group,0
+402,6117,Educational support services,Industry group,0
+403,611N,Education special,Other,0
+404,62,Health care and social assistance,Sector,1
+405,621,Ambulatory health care services,Subsector,0
+406,6211,Offices of physicians,Industry group,0
+407,6212,Offices of dentists,Industry group,0
+408,6213,Offices of other health practitioners,Industry group,0
+409,6214,Out-patient care centres,Industry group,0
+410,6215,Medical and diagnostic laboratories,Industry group,0
+411,6216,Home health care services,Industry group,0
+412,6219,Other ambulatory health care services,Industry group,0
+413,622,Hospitals,Subsector,0
+414,6221,General medical and surgical hospitals,Industry group,0
+415,6222,Psychiatric and substance use hospitals,Industry group,0
+416,6223,Specialty hospitals (except psychiatric and substance use),Industry group,0
+417,623,Nursing and residential care facilities,Subsector,0
+418,6231,Nursing care facilities,Industry group,0
+419,6232,"Residential facilities for persons with an intellectual or developmental disability, a mental health or substance use condition",Industry group,0
+420,6233,Community care facilities for the elderly,Industry group,0
+421,6239,Other residential care facilities,Industry group,0
+422,624,Social assistance,Subsector,0
+423,6241,Individual and family services,Industry group,0
+424,6242,"Community food and housing, and emergency and other relief services",Industry group,0
+425,6243,Vocational rehabilitation services,Industry group,0
+426,6244,Child day-care services,Industry group,0
+427,71,"Arts, entertainment and recreation",Sector,0
+428,711,"Performing arts, spectator sports and related industries",Subsector,0
+429,7111,Performing arts companies,Industry group,0
+430,7112,Spectator sports,Industry group,0
+431,7113,"Promoters (presenters) of performing arts, sports and similar events",Industry group,0
+432,7114,"Agents and managers for artists, athletes, entertainers and other public figures",Industry group,0
+433,7115,"Independent artists, writers and performers",Industry group,0
+434,712,Heritage institutions,Subsector,0
+435,"712,7121",Heritage institutions,LFS group,0
+436,713,"Amusement, gambling and recreation industries",Subsector,0
+437,7131,Amusement parks and arcades,Industry group,0
+438,7132,Gambling industries,Industry group,0
+439,7139,Other amusement and recreation industries,Industry group,0
+440,72,Accommodation and food services,Sector,1
+441,721,Accommodation services,Subsector,0
+442,7211,Traveller accommodation,Industry group,0
+443,7212,Recreational vehicle (RV) parks and recreational camps,Industry group,0
+444,7213,Rooming and boarding houses,Industry group,0
+445,722,Food services and drinking places,Subsector,0
+446,7221,Full-service restaurants,Industry group,0
+447,7222,Limited-service eating places,Industry group,0
+448,7223,Special food services,Industry group,0
+449,7224,Drinking places (alcoholic beverages),Industry group,0
+450,7225,Full-service restaurants and limited-service eating places,Industry group,0
+451,81,Other services (except public administration),Sector,1
+452,811,Repair and maintenance,Subsector,0
+453,8111,Automotive repair and maintenance,Industry group,0
+454,8112,Electronic and precision equipment repair and maintenance,Industry group,0
+455,8113,Commercial and industrial machinery and equipment (except automotive and electronic) repair and maintenance,Industry group,0
+456,8114,Personal and household goods repair and maintenance,Industry group,0
+457,812,Personal and laundry services,Subsector,0
+458,8121,Personal care services,Industry group,0
+459,8122,Funeral services,Industry group,0
+460,8123,Dry cleaning and laundry services,Industry group,0
+461,8129,Other personal services,Industry group,0
+462,813,"Religious, grant-making, civic, and professional and similar organizations",Subsector,0
+463,8132,Grant-making and giving services,Industry group,0
+464,8133,Social advocacy organizations,Industry group,0
+465,8134,Civic and social organizations,Industry group,0
+466,8139,"Business, professional, labour and other membership organizations",Industry group,0
+467,91,Public administration,Sector,1
+468,911,Federal government public administration,Subsector,0
+469,912,Provincial and territorial public administration,Subsector,0
+470,913,"Local, municipal and regional public administration",Subsector,0
+471,914,Indigenous public administration,Subsector,0
+472,GOODS,Goods-producing sector,Aggregate,0
+473,SERVICES,Services-producing sector,Aggregate,0
+474,UNCLASSIFIED,Unclassified industries,Aggregate,0

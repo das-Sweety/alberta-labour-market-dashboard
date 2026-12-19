@@ -1,0 +1,168 @@
+
+=== Q1 [Calgary vs Edmonton]  Annual averages and year-over-year employment growth  (24 rows)
+year | geo_name | employment_thousands | employment_yoy_pct | unemployment_rate | participation_rate
+2015 | Calgary | 797.8 |  | 6.2 | 74.3
+2016 | Calgary | 770.4 | -3.4 | 9.2 | 73.2
+2017 | Calgary | 790.7 | 2.6 | 9.0 | 74.1
+2018 | Calgary | 802.9 | 1.5 | 7.8 | 73.2
+2019 | Calgary | 835.2 | 4.0 | 7.3 | 74.2
+2020 | Calgary | 778.5 | -6.8 | 11.7 | 71.2
+2021 | Calgary | 810.0 | 4.0 | 9.2 | 71.3
+2022 | Calgary | 867.0 | 7.0 | 6.3 | 71.9
+2023 | Calgary | 902.8 | 4.1 | 6.2 | 70.9
+2024 | Calgary | 950.1 | 5.2 | 7.5 | 71.2
+2025 | Calgary | 990.5 | 4.3 | 7.5 | 70.5
+2026 | Calgary | 1041.1 | 5.1 | 6.7 | 71.3
+2015 | Edmonton | 753.1 |  | 5.7 | 73.4
+2016 | Edmonton | 749.4 | -0.5 | 7.3 | 73.2
+2017 | Edmonton | 746.4 | -0.4 | 8.4 | 72.5
+2018 | Edmonton | 767.6 | 2.8 | 6.7 | 71.9
+2019 | Edmonton | 786.5 | 2.5 | 7.2 | 72.4
+2020 | Edmonton | 726.8 | -7.6 | 11.6 | 68.6
+2021 | Edmonton | 775.4 | 6.7 | 9.0 | 70.6
+2022 | Edmonton | 803.8 | 3.7 | 5.9 | 69.7
+
+=== Q2 [Calgary vs Edmonton]  Monthly unemployment-rate gap with a 12-month rolling average  (95 rows)
+year_month | calgary | edmonton | gap_pts | gap_12m_avg
+2019-01 | 7.5 | 6.4 | 1.1 | 1.15
+2019-02 | 7.5 | 6.9 | 0.6 | 1.11
+2019-03 | 7.4 | 7.2 | 0.2 | 1.02
+2019-04 | 7.2 | 7.0 | 0.2 | 0.97
+2019-05 | 6.7 | 6.9 | -0.2 | 0.9
+2019-06 | 6.8 | 7.0 | -0.2 | 0.83
+2019-07 | 6.8 | 7.5 | -0.7 | 0.67
+2019-08 | 7.5 | 7.5 | 0.0 | 0.52
+2019-09 | 7.5 | 7.3 | 0.2 | 0.39
+2019-10 | 7.6 | 7.3 | 0.3 | 0.31
+2019-11 | 7.3 | 7.7 | -0.4 | 0.18
+2019-12 | 7.2 | 8.0 | -0.8 | 0.02
+2020-01 | 7.2 | 8.2 | -1.0 | -0.15
+2020-02 | 7.4 | 8.0 | -0.6 | -0.25
+2020-03 | 8.5 | 8.0 | 0.5 | -0.22
+2020-04 | 10.7 | 10.1 | 0.6 | -0.19
+2020-05 | 13.5 | 13.5 | 0.0 | -0.17
+2020-06 | 15.5 | 15.5 | 0.0 | -0.16
+2020-07 | 15.4 | 15.0 | 0.4 | -0.07
+2020-08 | 14.2 | 13.7 | 0.5 | -0.02
+
+=== Q3 [Sector job growth]  Alberta employment growth by industry, 2015 -> 2025  (16 rows)
+growth_rank | industry_name | emp_2015 | emp_2025 | jobs_added_thousands | growth_pct_2015_2025 | growth_pct_2019_2025
+1 | Professional, scientific and technical services | 169.7 | 245.9 | 76.2 | 44.9 | 37.8
+2 | Public administration | 93.6 | 132.5 | 38.9 | 41.6 | 22.0
+3 | Finance, insurance, real estate, rental and leasing | 107.6 | 144.9 | 37.3 | 34.7 | 30.4
+4 | Educational services | 133.3 | 175.0 | 41.7 | 31.3 | 16.4
+5 | Health care and social assistance | 259.6 | 339.1 | 79.5 | 30.6 | 19.1
+6 | Information, culture and recreation | 72.8 | 91.8 | 19.0 | 26.1 | 20.6
+7 | Utilities | 18.5 | 22.8 | 4.3 | 23.2 | 5.6
+8 | Transportation and warehousing | 131.5 | 151.8 | 20.3 | 15.4 | 9.4
+9 | Wholesale and retail trade | 314.3 | 360.9 | 46.6 | 14.8 | 3.4
+10 | Business, building and other support services | 76.0 | 82.3 | 6.3 | 8.3 | 3.9
+11 | Manufacturing | 141.5 | 149.5 | 8.0 | 5.7 | 10.5
+12 | Construction | 254.9 | 259.3 | 4.4 | 1.7 | 11.5
+13 | Accommodation and food services | 154.5 | 154.6 | 0.1 | 0.1 | 13.7
+14 | Forestry, fishing, mining, quarrying, oil and gas | 156.6 | 144.4 | -12.2 | -7.8 | 1.9
+15 | Other services (except public administration) | 117.2 | 97.6 | -19.6 | -16.7 | -8.2
+16 | Agriculture | 61.2 | 37.9 | -23.3 | -38.1 | -32.2
+
+=== Q4 [Occupation job growth]  Alberta employment by broad occupation group, 2019 -> 2025  (10 rows)
+occupation_group | emp_2019_k | emp_2025_k | jobs_added_k | growth_pct | unemployment_rate_2025
+Natural and applied sciences and related occupations, except management | 177.6 | 239.5 | 62.0 | 34.9 | 3.1
+Management occupations | 194.8 | 248.2 | 53.5 | 27.5 | 2.7
+Occupations in art, culture, recreation and sport, except management | 51.0 | 64.2 | 13.3 | 26.0 | 5.6
+Occupations in education, law and social, community and government services, except management | 226.2 | 284.5 | 58.3 | 25.8 | 3.8
+Health occupations, except management | 175.6 | 196.6 | 21.0 | 12.0 | 1.3
+Business, finance and administration occupations, except management | 363.0 | 392.5 | 29.5 | 8.1 | 3.1
+Trades, transport and equipment operators and related occupations, except management | 418.8 | 443.5 | 24.7 | 5.9 | 5.9
+Sales and service occupations, except management | 532.4 | 561.6 | 29.3 | 5.5 | 4.8
+Occupations in manufacturing and utilities, except management | 81.8 | 84.2 | 2.5 | 3.0 | 3.8
+Natural resources, agriculture and related production occupations, except management | 84.5 | 75.2 | -9.4 | -11.1 | 8.4
+
+=== Q5 [Wages by occupation]  Alberta vs Canada average hourly wage by broad occupation, 2025  (11 rows)
+occupation_group | alberta_hourly_2025 | canada_hourly_2025 | alberta_premium_pct | alberta_wage_growth_pct_2020_2025
+Management occupations | 60.66 | 60.11 | 0.9 | 9.2
+Natural and applied sciences and related occupations, except management | 51.63 | 49.07 | 5.2 | 17.2
+Occupations in education, law and social, community and government services, except management | 40.84 | 41.6 | -1.8 | 9.5
+Health occupations, except management | 40.67 | 38.24 | 6.4 | 11.5
+Natural resources, agriculture and related production occupations, except management | 38.41 | 32.14 | 19.5 | 12.5
+Total, all occupations | 37.34 | 36.4 | 2.6 | 11.2
+Trades, transport and equipment operators and related occupations, except management | 35.85 | 33.46 | 7.1 | 10.0
+Occupations in manufacturing and utilities, except management | 35.67 | 29.64 | 20.4 | 13.2
+Business, finance and administration occupations, except management | 35.57 | 35.6 | -0.1 | 6.8
+Occupations in art, culture, recreation and sport, except management | 28.82 | 31.43 | -8.3 | 2.8
+Sales and service occupations, except management | 23.93 | 23.7 | 0.9 | 8.8
+
+=== Q6 [Wages by industry]  Weekly earnings by industry sector: Alberta vs Canada, 2015 and 2025  (20 rows)
+industry_name | alberta_weekly_2025 | canada_weekly_2025 | alberta_premium_pct | alberta_growth_pct_2015_2025
+Mining, quarrying, and oil and gas extraction | 2647.02 | 2487.89 | 6.4 | 22.2
+Utilities | 2274.13 | 2186.45 | 4.0 | 12.1
+Management of companies and enterprises | 2079.59 | 1811.88 | 14.8 | 4.6
+Professional, scientific and technical services | 1863.06 | 1871.8 | -0.5 | 20.2
+Finance and insurance | 1836.69 | 1761.71 | 4.3 | 39.3
+Construction | 1723.04 | 1586.32 | 8.6 | 17.1
+Public administration | 1690.19 | 1685.54 | 0.3 | 26.4
+Information and cultural industries | 1682.23 | 1891.12 | -11.0 | 39.9
+Wholesale trade | 1524.32 | 1500.09 | 1.6 | 10.2
+Transportation and warehousing | 1518.36 | 1357.98 | 11.8 | 20.9
+Real estate and rental and leasing | 1449.96 | 1378.04 | 5.2 | 28.7
+Manufacturing | 1420.04 | 1363.01 | 4.2 | 9.3
+Total, all industries | 1357.7 | 1302.86 | 4.2 | 18.7
+Educational services | 1246.89 | 1315.83 | -5.2 | 16.0
+Administrative and support, waste management and remediation services | 1151.71 | 1081.94 | 6.4 | 17.2
+Other services (except public administration) | 1121.25 | 1096.41 | 2.3 | 20.0
+Health care and social assistance | 1088.17 | 1169.88 | -7.0 | 15.9
+Retail trade | 765.93 | 742.67 | 3.1 | 25.9
+Arts, entertainment and recreation | 732.86 | 760.0 | -3.6 | 28.8
+Accommodation and food services | 521.96 | 517.99 | 0.8 | 27.4
+
+=== Q7 [Shortage vs surplus: regions]  Vacancy rate and "unemployed people per job vacancy"  (58 rows)
+year | quarter | geo_name | job_vacancy_rate | unemployed_thousands | job_vacancies | unemployed_per_vacancy
+2019 | 1 | Calgary | 2.6 | 65.8 | 20260.0 | 3.2
+2019 | 2 | Calgary | 2.9 | 62.9 | 21865.0 | 2.9
+2019 | 3 | Calgary | 2.6 | 66.0 | 19960.0 | 3.3
+2019 | 4 | Calgary | 2.3 | 66.5 | 18235.0 | 3.6
+2020 | 1 | Calgary | 2.5 | 67.8 | 19280.0 | 3.5
+2020 | 4 | Calgary | 2.4 | 104.9 | 17565.0 | 6.0
+2021 | 1 | Calgary | 2.9 | 94.0 | 20310.0 | 4.6
+2021 | 2 | Calgary | 3.1 | 81.8 | 22150.0 | 3.7
+2021 | 3 | Calgary | 4.0 | 80.5 | 29720.0 | 2.7
+2021 | 4 | Calgary | 4.3 | 72.7 | 32340.0 | 2.2
+2022 | 1 | Calgary | 4.4 | 67.1 | 33920.0 | 2.0
+2022 | 2 | Calgary | 4.7 | 59.7 | 36810.0 | 1.6
+2022 | 3 | Calgary | 4.7 | 49.3 | 37765.0 | 1.3
+2022 | 4 | Calgary | 4.5 | 58.1 | 36545.0 | 1.6
+2023 | 1 | Calgary | 4.1 | 62.9 | 34095.0 | 1.8
+2023 | 2 | Calgary | 3.7 | 59.5 | 31720.0 | 1.9
+2023 | 3 | Calgary | 3.5 | 58.2 | 29535.0 | 2.0
+2023 | 4 | Calgary | 3.5 | 56.0 | 29255.0 | 1.9
+2024 | 1 | Calgary | 3.3 | 63.1 | 28540.0 | 2.2
+2024 | 2 | Calgary | 3.0 | 84.1 | 25695.0 | 3.3
+
+=== Q8 [Shortage vs surplus: industries]  Labour-market tightness scorecard, Alberta, 2023  (14 rows)
+industry_name | vacancy_rate | unemployment_rate | avg_offered_hourly_wage | employment_k | labour_market_signal
+Accommodation and food services | 8.7 | 6.1 | 16.29 | 131.6 | Mixed
+Construction | 6.5 | 5.5 | 28.52 | 240.1 | Tight (shortage signal)
+Other services (except public administration) | 5.7 | 3.5 | 24.8 | 100.8 | Tight (shortage signal)
+Transportation and warehousing | 5.4 | 3.7 | 27.93 | 140.3 | Tight (shortage signal)
+Real estate and rental and leasing | 4.0 | 3.5 | 28.24 | 49.5 | Mixed
+Retail trade | 3.9 | 3.7 | 18.94 | 266.0 | Mixed
+Professional, scientific and technical services | 3.7 | 2.7 | 35.34 | 241.2 | Mixed
+Health care and social assistance | 3.5 | 2.4 | 25.59 | 320.5 | Mixed
+Wholesale trade | 3.3 | 4.3 | 28.31 | 95.4 | Mixed
+Manufacturing | 3.1 | 2.5 | 26.81 | 146.6 | Mixed
+Public administration | 3.1 | 1.6 | 33.46 | 111.3 | Mixed
+Finance and insurance | 2.4 | 2.6 | 31.11 | 77.5 | Mixed
+Educational services | 1.6 | 3.0 | 29.55 | 162.2 | Mixed
+Utilities | 1.6 |  | 42.17 | 20.1 | Insufficient data
+
+=== Q9 [Forward-looking]  Occupations adding the most jobs to 2033, Calgary vs Edmonton  (10 rows)
+noc3_code | noc3_name | calgary_jobs_added | calgary_growth_pct | edmonton_jobs_added | edmonton_growth_pct
+212 | Professional occupations in applied sciences (except engineering) | 19500.0 | 61.3 | 17200.0 | 60.4
+412 | Professional occupations in education services | 11200.0 | 32.2 | 9600.0 | 30.7
+321 | Technical occupations in health (except practitioners of natural healing) | 10900.0 | 45.0 | 9600.0 | 44.2
+331 | Assisting occupations in support of health services | 10600.0 | 40.9 | 9200.0 | 39.5
+313 | Nursing and allied health professionals | 7800.0 | 48.1 | 6700.0 | 45.9
+422 | Paraprofessional occupations in legal, social, community and education services | 7500.0 | 42.1 | 6600.0 | 41.3
+131 | Administrative occupations | 7000.0 | 21.7 | 6000.0 | 20.8
+111 | Professional occupations in finance | 6500.0 | 29.0 | 5700.0 | 28.4
+213 | Professional occupations in engineering | 6300.0 | 29.2 | 5400.0 | 27.8
+720 | Technical trades contractors and supervisors | 6300.0 | 30.6 | 5500.0 | 29.7

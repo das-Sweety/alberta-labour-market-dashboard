@@ -1,0 +1,12 @@
+geo_id,geo_name,geo_type,province,geo_label
+1,Canada,Country,,Canada
+2,Alberta,Province,Alberta,Alberta
+3,Calgary,CMA,Alberta,Calgary (CMA)
+4,Edmonton,CMA,Alberta,Edmonton (CMA)
+5,Lethbridge-Medicine Hat,Economic region,Alberta,Lethbridge-Medicine Hat (Economic region)
+6,Camrose-Drumheller,Economic region,Alberta,Camrose-Drumheller (Economic region)
+7,Calgary,Economic region,Alberta,Calgary (Economic region)
+8,Banff-Jasper-Rocky Mountain House and Athabasca-Grande Prairie-Peace River,Economic region,Alberta,Banff-Jasper-Rocky Mountain House and Athabasca-Grande Prairie-Peace River (Economic region)
+9,Red Deer,Economic region,Alberta,Red Deer (Economic region)
+10,Edmonton,Economic region,Alberta,Edmonton (Economic region)
+11,Wood Buffalo-Cold Lake,Economic region,Alberta,Wood Buffalo-Cold Lake (Economic region)

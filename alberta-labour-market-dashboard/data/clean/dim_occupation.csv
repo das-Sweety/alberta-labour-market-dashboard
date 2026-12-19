@@ -1,0 +1,61 @@
+occupation_key,parent_key,noc_code,noc_name,level
+1,,00-95,"Total, all occupations",0
+2,1.0,"00, 10, 20, 30, 40, 50, 60, 70, 80, 90",Management occupations,1
+3,2.0,0,Legislative and senior management occupations,2
+4,2.0,"10, 20, 30, 40, 50",Specialized middle management occupations,2
+5,2.0,60,Middle management occupations in retail and wholesale trade and customer services,2
+6,2.0,"70, 80, 90","Middle management occupations in trades, transportation, production and utilities",2
+7,1.0,11-14,"Business, finance and administration occupations, except management",1
+8,7.0,11,Professional occupations in finance and business,2
+9,8.0,111,Professional occupations in finance,3
+10,8.0,112,Professional occupations in business,3
+11,7.0,12,Administrative and financial supervisors and specialized administrative occupations,2
+12,7.0,13,Administrative occupations and transportation logistics occupations,2
+13,7.0,14,Administrative and financial support and supply chain logistics occupations,2
+14,1.0,21-22,"Natural and applied sciences and related occupations, except management",1
+15,14.0,21,Professional occupations in natural and applied sciences,2
+16,15.0,211,Professional occupations in natural sciences,3
+17,15.0,212,Professional occupations in applied sciences (except engineering),3
+18,15.0,213,Professional occupations in engineering,3
+19,14.0,22,Technical occupations related to natural and applied sciences,2
+20,1.0,31-33,"Health occupations, except management",1
+21,20.0,31,Professional occupations in health,2
+22,21.0,311,Health treating and consultation services professionals,3
+23,21.0,312,Therapy and assessment professionals,3
+24,21.0,313,Nursing and allied health professionals,3
+25,20.0,32,Technical occupations in health,2
+26,20.0,33,Assisting occupations in support of health services,2
+27,1.0,41-45,"Occupations in education, law and social, community and government services, except management",1
+28,27.0,41,"Professional occupations in law, education, social, community and government services",2
+29,28.0,411,Professional occupations in law,3
+30,28.0,412,Professional occupations in education services,3
+31,28.0,413,Professional occupations in social and community services,3
+32,28.0,414,Professional occupations in government services,3
+33,27.0,42,"Front-line public protection services and paraprofessional occupations in legal, social, community, education services",2
+34,33.0,421,Occupations in front-line public protection services,3
+35,33.0,422,"Paraprofessional occupations in legal, social, community and education services",3
+36,27.0,43,Assisting occupations in education and in legal and public protection,2
+37,27.0,44-45,"Care providers and public protection support occupations and student monitors, crossing guards and related occupations",2
+38,1.0,51-55,"Occupations in art, culture, recreation and sport, except management",1
+39,38.0,51,Professional occupations in art and culture,2
+40,38.0,52,"Technical occupations in art, culture and sport",2
+41,38.0,53,"Occupations in art, culture and sport",2
+42,38.0,54-55,"Support occupations in art, culture and sport",2
+43,1.0,62-65,"Sales and service occupations, except management",1
+44,43.0,62,Retail sales and service supervisors and specialized occupations in sales and services,2
+45,43.0,63,Occupations in sales and services,2
+46,43.0,64,Sales and service representatives and other customer and personal services occupations,2
+47,43.0,65,Sales and service support occupations,2
+48,1.0,72-75,"Trades, transport and equipment operators and related occupations, except management",1
+49,48.0,72,Technical trades and transportation officers and controllers,2
+50,48.0,73,General trades,2
+51,48.0,74,"Mail and message distribution, other transport equipment operators and related maintenance workers",2
+52,48.0,75,"Helpers and labourers and other transport drivers, operators and labourers",2
+53,1.0,82-85,"Natural resources, agriculture and related production occupations, except management",1
+54,53.0,82-83,"Supervisors and occupations in natural resources, agriculture and related production",2
+55,53.0,84-85,"Workers and labourers in natural resources, agriculture and related production",2
+56,1.0,92-95,"Occupations in manufacturing and utilities, except management",1
+57,56.0,92-93,"Supervisors, central control and process operators in processing, manufacturing and utilities and aircraft assemblers and inspectors",2
+58,56.0,94,"Machine operators, assemblers and inspectors in processing, manufacturing and printing",2
+59,56.0,95,"Labourers in processing, manufacturing and utilities",2
+60,1.0,UNCLASSIFIED,Unclassified occupations,1
