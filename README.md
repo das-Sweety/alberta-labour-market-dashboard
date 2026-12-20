@@ -24,6 +24,26 @@ I started this to research which sectors to target in my own job search, then tu
 
 Alberta and Canada (as a benchmark) are kept for every table; Calgary and Edmonton for city-level ones.
 
+## Dashboard
+
+![Page 1: Calgary vs Edmonton and sector growth](dashboard_page1.png)
+![Page 2: Wages, vacancies and outlook](dashboard_page2.png)
+
+The Power BI report is `Alberta-Labour-Market-Dashboard.pbix`.
+
+## Repository contents
+
+- `alberta-labour-market-dashboard/` contains the project files: `sql/` (schemas, load scripts and the 9 portfolio queries), `data/clean/` (13 tidy tables), `db/` (SQLite database), `scripts/` (Python cleaning and loading scripts) and `docs/` (Power BI guide, talking points).
+- `Alberta-Labour-Market-Dashboard.pbix` is the Power BI report.
+
+## Key findings
+
+- Calgary's unemployment rate ran above Edmonton's in 2016 to 2018; from 2019 the two moved almost together.
+- Professional/technical services (+45%), public administration (+42%) and finance/real estate (+35%) grew fastest from 2015 to 2025. Agriculture (-38%) shrank the most.
+- Mining, oil and gas has the highest weekly earnings ($2,647 in Alberta vs $2,488 across Canada in 2025).
+- In 2023, construction, transportation and warehousing, and other services show the clearest shortage signals (high vacancies, low unemployment).
+- Applied sciences, education and health occupations add the most jobs in Calgary and Edmonton to 2033.
+
 ## Database design
 
 A star schema: 5 dimensions (`dim_date`, `dim_geo`, `dim_industry`, `dim_occupation`, `dim_noc3`) and 8 fact tables, all with primary and foreign keys.
